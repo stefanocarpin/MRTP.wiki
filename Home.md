@@ -5,4 +5,4 @@ It is assumed you have Ubuntu 20.04 installed.
 * Install ROS2 foxy: follow instructions on https://docs.ros.org/en/foxy/Installation.html  for Desktop Install
 * Install Gazebo 11: follow instuctions on https://classic.gazebosim.org/download
 * Install additional ROS packages: run the following command 
-sudo apt install ros-foxy-*
+`sudo apt install ros-foxy-*`
