@@ -3,7 +3,7 @@ The following instructions are provided to setup the environment to execute the 
 It is assumed you have Ubuntu 20.04 installed.
 
 * Install ROS2 Foxy: follow instructions for Desktop Install on https://docs.ros.org/en/foxy/Installation.html.
-* Install Gazebo version 11: follow instructions on https://classic.gazebosim.org/download.
+* Install Gazebo: `sudo apt install ros-foxy-gazebo-ros ros-foxy-gazebo-plugins`
 * Install colcon: follow instructions on https://colcon.readthedocs.io/en/released/user/installation.html
-* Install additional ROS2 packages: run the following command 
+* Optional: Install additional ROS2 packages: run the following command 
 `sudo apt install ros-foxy-*`  (be patient -- this will take some time).
