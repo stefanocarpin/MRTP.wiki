@@ -7,4 +7,4 @@ It is assumed you have Ubuntu 20.04 installed and it is recommended you install 
 * Install colcon: follow instructions on https://colcon.readthedocs.io/en/released/user/installation.html
 * Optional: Install additional ROS2 packages: `sudo apt install ros-foxy-*`  (be patient -- this will take some time and a lot of space!).
 * It is advised that you add the following command to your startup scripts (e.g., .basrc)
-        source /opt/ros/foxy/setup.bash
+        `source /opt/ros/foxy/setup.bash`
