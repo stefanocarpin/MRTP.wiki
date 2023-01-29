@@ -4,7 +4,7 @@ It is assumed you have Ubuntu 20.04 installed and it is recommended you install 
 
 * Install ROS2 Foxy: follow instructions for Desktop Install on https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html.
 * Install Gazebo: `sudo apt install ros-foxy-gazebo-*`
-* Install the turtlebot packages: `sudo apt install ros-foxy-turtlebot3*`
+* Install the turtlebot packages: `sudo apt install ros-foxy-turtlebot3*`  (you can skip this step if you do the optional step described below)
 * Install colcon: follow instructions on https://colcon.readthedocs.io/en/released/user/installation.html
 * Optional: Install additional ROS2 packages: `sudo apt install ros-foxy-*`  (be patient -- this will take some time and a lot of space!).
 * It is advised that you add the following command to your startup scripts (e.g., .basrc)
