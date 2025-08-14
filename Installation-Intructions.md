@@ -1,6 +1,6 @@
 The following instructions are provided to setup the environment to execute the examples provided in the textbook and to solve the assignments given in the CSE180 class ("Introduction to Robotics") offered at the University of California, Merced.
 
-It is assumed you have Ubuntu 24.04 installed and it is recommended you install the Ubuntu deb packages.
+It is assumed you have Ubuntu 24.04 installed and it is recommended you install the Ubuntu deb packages for the Jazzy ROS 2 distribution. If you have an older Ubuntu version, you cannot install ROS2 Jazzy. The code in this repository has been developed and tested on Jazzy and is not expected to work on older ROS 2 versions. See also https://docs.ros.org/en/jazzy/Releases.html for more details on ROS/Ubuntu distributions. If you have a different operating system (e.g., Windows or Mac Os), follow the instructions for Docker. 
 
 * Install ROS2 Jazzy: follow the instructions for Desktop Install on https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html.
 * Install the nav2 packages: 
