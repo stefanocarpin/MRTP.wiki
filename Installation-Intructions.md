@@ -3,7 +3,7 @@ The following instructions are provided to setup the environment to execute the 
 It is assumed you have Ubuntu 24.04 installed and it is recommended you install the Ubuntu deb packages for the Jazzy ROS 2 distribution. If you have an older Ubuntu version, you cannot install ROS2 Jazzy. The code in this repository has been developed and tested only on Jazzy and is not expected to work on other ROS 2 versions (although it may work...) See also https://docs.ros.org/en/jazzy/Releases.html for more details on ROS/Ubuntu distributions. If you have a different operating system (e.g., Windows or Mac Os), follow the instructions for Docker. 
 
 * Install ROS2 Jazzy: follow the instructions for _Desktop Install_ on https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html.
-* Install the nav2 packages: 
+* Next, install the nav2 and the clearpath packages: 
 
 `sudo apt install ros-jazzy-navigation2 ros-jazzy-nav2-bringup ros-jazzy-clearpath-simulator` 
 
