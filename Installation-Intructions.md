@@ -5,7 +5,7 @@ It is assumed you have Ubuntu 24.04 installed and it is recommended you install 
 * Install ROS2 Jazzy: follow the instructions for _Desktop Install_ on https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html.
 * Next, install the nav2 and the clearpath packages: 
 
-`sudo apt install ros-jazzy-navigation2 ros-jazzy-nav2-bringup ros-jazzy-clearpath-simulator` 
+`sudo apt install ros-jazzy-navigation2 ros-jazzy-nav2-bringup ros-jazzy-clearpath-simulator ros-jazzy-kortex-description` 
 
 (see also  https://docs.nav2.org/ for more details)
 
